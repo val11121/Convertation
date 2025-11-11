@@ -1,0 +1,47 @@
+[
+  {
+    "Id": 1,
+    "FromCurrency": "RUB",
+    "ToCurrency": "USD",
+    "Amount": 50,
+    "Result": 0.512821,
+    "Timestamp": "2025-10-28T17:18:15.7480693Z",
+    "ExchangeRate": 0.010256
+  },
+  {
+    "Id": 2,
+    "FromCurrency": "USD",
+    "ToCurrency": "RUB",
+    "Amount": 50,
+    "Result": 4875.0,
+    "Timestamp": "2025-10-28T17:19:01.4447155Z",
+    "ExchangeRate": 97.5
+  },
+  {
+    "Id": 3,
+    "FromCurrency": "RUB",
+    "ToCurrency": "EUR",
+    "Amount": 77,
+    "Result": 0.724638,
+    "Timestamp": "2025-10-28T17:57:15.1939935Z",
+    "ExchangeRate": 0.009411
+  },
+  {
+    "Id": 4,
+    "FromCurrency": "RUB",
+    "ToCurrency": "JPY",
+    "Amount": 33,
+    "Result": 50.769231,
+    "Timestamp": "2025-10-28T18:28:40.0002774Z",
+    "ExchangeRate": 1.538462
+  },
+  {
+    "Id": 5,
+    "FromCurrency": "RUB",
+    "ToCurrency": "USD",
+    "Amount": 12,
+    "Result": 0.123077,
+    "Timestamp": "2025-11-11T22:17:59.8134706Z",
+    "ExchangeRate": 0.010256
+  }
+]
